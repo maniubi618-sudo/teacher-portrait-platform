@@ -1,0 +1,141 @@
+{
+  "source_url": "https://stats.hainan.gov.cn/tjj/tjsu/ndsj/2025/202606/P020260618358658287664.pdf",
+  "sha256": "de4c359f92f6f09fe361e730d7972ed130fd1a1519bfb39f5fab54fd8507848b",
+  "method": "官方PDF原图核对校正；不是模拟值或统计推算",
+  "reviewed_on": "2026-11-06",
+  "cells": [
+    {
+      "page": 444,
+      "region": "海口市",
+      "metric": "schools",
+      "value": 40,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "三亚市",
+      "metric": "schools",
+      "value": 22,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "儋州市",
+      "metric": "schools",
+      "value": 18,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "五指山市",
+      "metric": "schools",
+      "value": 3,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "琼海市",
+      "metric": "schools",
+      "value": 10,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "文昌市",
+      "metric": "schools",
+      "value": 6,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "万宁市",
+      "metric": "schools",
+      "value": 6,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "东方市",
+      "metric": "schools",
+      "value": 7,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "定安县",
+      "metric": "schools",
+      "value": 2,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "屯昌县",
+      "metric": "schools",
+      "value": 3,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "澄迈县",
+      "metric": "schools",
+      "value": 6,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "临高县",
+      "metric": "schools",
+      "value": 6,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "白沙县",
+      "metric": "schools",
+      "value": 2,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "昌江县",
+      "metric": "schools",
+      "value": 3,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "乐东县",
+      "metric": "schools",
+      "value": 5,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "陵水县",
+      "metric": "schools",
+      "value": 6,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "保亭县",
+      "metric": "schools",
+      "value": 2,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 444,
+      "region": "琼中县",
+      "metric": "schools",
+      "value": 1,
+      "evidence": "表21-6，学校数（所）列"
+    },
+    {
+      "page": 445,
+      "region": "五指山市",
+      "metric": "schools",
+      "value": 3,
+      "evidence": "表21-7，学校数（所）列"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "demo": true,
+  "counts": {
+    "dim_teacher": 500,
+    "ods_raw_records": 3031,
+    "source_observations": 3000,
+    "fact_tool_usage": 11712,
+    "fact_ai_scene": 17784,
+    "fact_questionnaire": 2928,
+    "fact_training": 1436,
+    "analysis_runs": 2
+  },
+  "note": "模拟演示集，非调研结果"
+}

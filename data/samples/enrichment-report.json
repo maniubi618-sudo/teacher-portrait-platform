@@ -1,0 +1,622 @@
+{
+  "checked_at": "2026-11-06T13:30:07.809573+00:00",
+  "base_checks": 93,
+  "checks": [
+    {
+      "check": "/public/statistics?year=2024",
+      "passed": true
+    },
+    {
+      "check": "18个年鉴原列市县，未补造三沙",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?year=2023&education_stage=primary",
+      "passed": true
+    },
+    {
+      "check": "2023/primary18市县三类规模数据",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?year=2023&education_stage=junior",
+      "passed": true
+    },
+    {
+      "check": "2023/junior18市县三类规模数据",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?year=2023&education_stage=senior",
+      "passed": true
+    },
+    {
+      "check": "2023/senior18市县三类规模数据",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?year=2024&education_stage=primary",
+      "passed": true
+    },
+    {
+      "check": "2024/primary18市县三类规模数据",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?year=2024&education_stage=junior",
+      "passed": true
+    },
+    {
+      "check": "2024/junior18市县三类规模数据",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?year=2024&education_stage=senior",
+      "passed": true
+    },
+    {
+      "check": "2024/senior18市县三类规模数据",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=HN0172566b&year=2024",
+      "passed": true
+    },
+    {
+      "check": "市县生师比未知，不推算",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=HN0172566b&year=2025",
+      "passed": true
+    },
+    {
+      "check": "2025市县尚未取得，全部保留空值",
+      "passed": true
+    },
+    {
+      "check": "/public/resources?page_size=100",
+      "passed": true
+    },
+    {
+      "check": "2门课程79个实际目录条目",
+      "passed": true
+    },
+    {
+      "check": "视频时长不冒充认定学时",
+      "passed": true
+    },
+    {
+      "check": "公告费用6条以上已明示",
+      "passed": true
+    },
+    {
+      "check": "保留8周4周原文冲突",
+      "passed": true
+    },
+    {
+      "check": "/public/digital-indicators",
+      "passed": true
+    },
+    {
+      "check": "7条数字化背景指标含海南相对倍数",
+      "passed": true
+    },
+    {
+      "check": "/public/research-datasets",
+      "passed": true
+    },
+    {
+      "check": "外部科研样本149响应19条目，非海南",
+      "passed": true
+    },
+    {
+      "check": "量表端点缺失明确标记假设",
+      "passed": true
+    },
+    {
+      "check": "digital导出实际可读取",
+      "passed": true
+    },
+    {
+      "check": "research导出实际可读取",
+      "passed": true
+    },
+    {
+      "check": "resources导出实际可读取",
+      "passed": true
+    },
+    {
+      "check": "351条年鉴原表记录",
+      "passed": true
+    },
+    {
+      "check": "独立科研记录149行",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#33",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#34",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#35",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#59",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#60",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#61",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#49",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#50",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#78",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#79",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#80",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#81",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#82",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#83",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#84",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#85",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#62",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#86",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#71",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#72",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#73",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#76",
+      "passed": true
+    },
+    {
+      "check": "原件摘要匹配#77",
+      "passed": true
+    }
+  ],
+  "passed": 56,
+  "total": 56,
+  "counts": {
+    "tables": 35,
+    "current_documents": 23,
+    "province_cells": 72,
+    "province_values": 69,
+    "province_missing": 3,
+    "yearbook_rows": 351,
+    "listed_hainan_areas": 18,
+    "public_resources": 12,
+    "training_pdfs": 8,
+    "course_units": 79,
+    "digital_indicators": 7,
+    "external_samples": 149,
+    "external_items": 19
+  },
+  "private_integrity": {
+    "dim_teacher": {
+      "count": 500,
+      "sha256": "4a7377f4e6a87fb5778f0d5c09246b331ff8287107190519e608597ee465e3a3",
+      "unchanged": true
+    },
+    "dim_school": {
+      "count": 24,
+      "sha256": "f80257975459f4779c833349c972c12428e0c4addd18d08a97ceee1bbc15f100",
+      "unchanged": true
+    },
+    "fact_tool_usage": {
+      "count": 11712,
+      "sha256": "55e39591c84831cea01d0817bf49bbd1864d91b85165ce8f97a5a97a98403f07",
+      "unchanged": true
+    },
+    "fact_ai_scene": {
+      "count": 17784,
+      "sha256": "9fffcc924f0eb29c1a8ed8f39954c65d974aea1390bac049a114c682d8fde0a0",
+      "unchanged": true
+    },
+    "fact_questionnaire": {
+      "count": 2928,
+      "sha256": "65502d5d8d15198db1738d2e6f0f333556fa611eecc9e656a4ef237716c6de20",
+      "unchanged": true
+    },
+    "fact_training": {
+      "count": 1436,
+      "sha256": "e25e92757c49c69f1065e497726c6b64094386546102d5563342ac03c28da698",
+      "unchanged": true
+    },
+    "source_observations": {
+      "count": 3000,
+      "sha256": "85dc576b0174daca8c9f98c226cd62d46a1c4b8b368b480d305cabe20455fe95",
+      "unchanged": true
+    },
+    "system_settings": {
+      "count": 1,
+      "sha256": "4c79b77f24d701212a99bcb9ee62f53383bc2649f76b859c898d80704de43c46",
+      "unchanged": true
+    }
+  },
+  "sources": [
+    {
+      "title": "2023年全国教育事业发展统计公报",
+      "url": "https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202410/t20241024_1159002.html",
+      "version": 33,
+      "raw_hash": "ee83937667f05b988c618dcbe9b31ef59df2cd1dc85958283212c3a79b34c4c2",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "2024年全国教育事业发展统计公报",
+      "url": "https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202506/t20250611_1193760.html",
+      "version": 34,
+      "raw_hash": "8693f182c6d0d8799a939205f6cd1d7588bfd11bbbe65ab5fbb22d1dc07ccd2f",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "2025年全国教育事业发展统计公报",
+      "url": "https://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202607/t20260706_1442870.html",
+      "version": 35,
+      "raw_hash": "516c85d233176678d6c1b6aef0d4f7b5caad2417fe96cce8517a1ea13de26438",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "2023年海南省国民经济和社会发展统计公报 -- 2023 -- 海南省统计局",
+      "url": "https://stats.hainan.gov.cn/tjj/tjgb/fzgb/2023/202402/t20240220_3598617.html",
+      "version": 59,
+      "raw_hash": "d39b8ca4dde8a769b1002c9d43678dcc17c46b37a3554fc55172fd5c89bbc59e",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "2024年海南省国民经济和社会发展统计公报 -- 2024 -- 海南省统计局",
+      "url": "https://stats.hainan.gov.cn/tjj/tjgb/fzgb/2023_87039/202503/t20250313_3832017.html",
+      "version": 60,
+      "raw_hash": "0e0f4a29cdd464cfb3636c7fc553b39ace2d75f95547970bc189325797f93e81",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "2025年海南省国民经济和社会发展统计公报 -- 2025 -- 海南省统计局",
+      "url": "https://stats.hainan.gov.cn/tjj/tjgb/fzgb/2023_88252/202602/t20260226_4032927.html",
+      "version": 61,
+      "raw_hash": "bd7c968892498bda183ae258874d49eebe4d669e3d0baa49bb0dded62baca806",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "教育部关于发布《教师数字素养》教育行业标准的通知",
+      "url": "https://www.moe.gov.cn/srcsite/A16/s3342/202302/t20230214_1044634.html",
+      "version": 49,
+      "raw_hash": "d362986c84406aba912fb69948848add8e90c5f52e88021d9572d11226ebf7b5",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "教育部办公厅关于组织实施数字化赋能教师发展行动的通知",
+      "url": "https://www.moe.gov.cn/srcsite/A10/s7034/202507/t20250704_1196586.html",
+      "version": 50,
+      "raw_hash": "d2cd5dcc97d98ee04b896481831c9361dc05fd2b58135ac5589ffd976107604b",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "中央电化教育馆培训中心关于举办杭州市余杭区2026年中小学教师人工智能素养提升高级研修班的通知",
+      "url": "https://teta.ncet.edu.cn/neweduc/portal/dj/showBulletin.do?id=6d687a57-fdf3-4272-91ad-9fc162218b5c",
+      "version": 78,
+      "raw_hash": "5d8aeafe6f909a6ae2368725c9382a03407116bfecbeb3c79ea46bff8943442c",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T11:39:04.170973Z"
+    },
+    {
+      "title": "关于举办2026年度中小学幼儿园教师人工智能深度应用能力提升培训的通知",
+      "url": "https://teta.ncet.edu.cn/neweduc/portal/dj/showBulletin.do?id=6225750f-9a8a-45ab-ab8b-9180da3fcb10",
+      "version": 79,
+      "raw_hash": "9844e848a801bd1b6c14338595091f91f90d12f3faf8c1a2b28f61b65985b98a",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T11:39:08.113598Z"
+    },
+    {
+      "title": "中央电化教育馆培训中心关于开展《氛围编程：用AI提升教学工作效率》研修班的通知",
+      "url": "https://teta.ncet.edu.cn/neweduc/portal/dj/showBulletin.do?id=3efbc0ff-adea-4ff7-8330-f0fafc12df61",
+      "version": 80,
+      "raw_hash": "f4e46414ab0abcdeeb44560911db643ebbe91353c373ddbc9fd674d35fbef05f",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T11:39:11.562883Z"
+    },
+    {
+      "title": "中央电化教育馆培训中心关于举办杭州市余杭区2026年中小学教师人工智能素养领航研修班的通知",
+      "url": "https://teta.ncet.edu.cn/neweduc/portal/dj/showBulletin.do?id=bdfab85d-7806-4f4c-bf9f-76b63cbde72a",
+      "version": 81,
+      "raw_hash": "b4206fd106cc292d957de073c608c5cc9fdc6b980c79a6a5efbd8ef370bb50d7",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T08:03:16.651096Z"
+    },
+    {
+      "title": "关于开展“智教未来”人工智能赋能教育教学创新专业能力提升项目的通知",
+      "url": "https://teta.ncet.edu.cn/neweduc/portal/dj/showBulletin.do?id=3a715904-4dce-4f05-a476-08f9eacded89",
+      "version": 82,
+      "raw_hash": "2ee457e9d2e162354afd12fdc43b4c01119006688ab567c401050f487ad375a6",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T11:39:55.170968Z"
+    },
+    {
+      "title": "教育部教育技术与资源发展中心(中央电化教育馆)关于举办2026年系列教师培训班的通知",
+      "url": "https://teta.ncet.edu.cn/neweduc/portal/dj/showBulletin.do?id=6ee7a8ba-7a25-4b6e-8d11-209f37fc055c",
+      "version": 83,
+      "raw_hash": "81413596936436cdf6b0d40575ee47544b879ed0bf7b0b7a8e818cbb1f067f2f",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T11:39:58.336241Z"
+    },
+    {
+      "title": "中央电化教育馆培训中心关于举办2026年秋季学期系列教师培训班的通知",
+      "url": "https://teta.ncet.edu.cn/neweduc/portal/dj/showBulletin.do?id=602c5360-6360-429a-8b4f-35e771c6132e",
+      "version": 84,
+      "raw_hash": "fda4add38d878f3b13dc8aaa955510f6dae147a2adda94ca61c622606b8362e9",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T11:40:02.465587Z"
+    },
+    {
+      "title": "中央电化教育馆培训中心关于举办初中理化生骨干教师实验教学能力提升专题培训班的通知",
+      "url": "https://teta.ncet.edu.cn/neweduc/portal/dj/showBulletin.do?id=314bb657-3c6a-4d64-a54f-5c892c2b67ca",
+      "version": 85,
+      "raw_hash": "5423a7c0503994fc81900b971c79dcb8a600f8723de3913e10e1005c8ebc710f",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T11:40:07.020849Z"
+    },
+    {
+      "title": "数字教育 引领未来——我国教育数字化工作取得积极成效综述",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/s5147/202401/t20240130_1113352.html",
+      "version": 62,
+      "raw_hash": "8c595dcf6c1ee5c5dcab00ed2d9c953595d469650ea15c5acc068d5d4156d934",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "Modeling Elementay Teachers' Readiness to Adopt Generative AI in Instructional Decision-Making:  A Nationwide Quantitative Survey in Indonesia",
+      "url": "https://zenodo.org/records/21076929",
+      "version": 86,
+      "raw_hash": "3f0a17c742062cccb679bf67b9a347156ec93e462a6e5fb364f07e008f838d81",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "海南统计年鉴2024 · 教育统计表",
+      "url": "https://stats.hainan.gov.cn/tjj/tjsu/ndsj/2024/202412/P020250116308974141111.pdf",
+      "version": 71,
+      "raw_hash": "c7fe8893bd3a3a6fd3ae900b6d9e21a3c7b2013f84758272d7c1480192c84c7e",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T09:53:01.778457+00:00"
+    },
+    {
+      "title": "海南统计年鉴2025 · 教育统计表",
+      "url": "https://stats.hainan.gov.cn/tjj/tjsu/ndsj/2025/202606/P020260618358658287664.pdf",
+      "version": 72,
+      "raw_hash": "de4c359f92f6f09fe361e730d7972ed130fd1a1519bfb39f5fab54fd8507848b",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T10:06:38.142917+00:00"
+    },
+    {
+      "title": "国育平：写在国家教育数字化战略实施三周年之际",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/s5148/202504/t20250418_1187852.html",
+      "version": 73,
+      "raw_hash": "46c2eb86cd7aa3f8c808dccb61c173b86863ac3579aef32033fcf8a628102790",
+      "acquisition_mode": "live_http",
+      "original_downloaded_at": null
+    },
+    {
+      "title": "数字素养提升",
+      "url": "https://core.teacher.vocational.smartedu.cn/p/course/o/o_1040782114833412096",
+      "version": 76,
+      "raw_hash": "29d329dfd91bb731bf0e67cccf0b03f8be13a466a347cc808c1400d8adebd9b2",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T10:02:02.396755+00:00"
+    },
+    {
+      "title": "数字素养与技能提升",
+      "url": "https://core.teacher.vocational.smartedu.cn/p/course/skill/detail_906726619855237120",
+      "version": 77,
+      "raw_hash": "8d045c46b749c95b098fb1f9b518400d339718084c389681ef72fe630af0e1b0",
+      "acquisition_mode": "verified-original-replay",
+      "original_downloaded_at": "2026-11-06T10:02:02.983242+00:00"
+    }
+  ],
+  "source_status": [
+    {
+      "id": "moe_statistics",
+      "status": "available",
+      "last_error": null
+    },
+    {
+      "id": "hainan_statistics",
+      "status": "available",
+      "last_error": null
+    },
+    {
+      "id": "moe_policies",
+      "status": "available",
+      "last_error": null
+    },
+    {
+      "id": "ncet_training",
+      "status": "archived",
+      "last_error": "正文读取失败：ConnectionError"
+    },
+    {
+      "id": "hainan_education",
+      "status": "restricted",
+      "last_error": "规划核验时入口返回403；默认关闭，后续可显式检查恢复情况。"
+    },
+    {
+      "id": "hainan_yearbooks",
+      "status": "available",
+      "last_error": null
+    },
+    {
+      "id": "smartedu_learning",
+      "status": "archived",
+      "last_error": "来源返回HTTP 500"
+    },
+    {
+      "id": "moe_digital_indicators",
+      "status": "available",
+      "last_error": null
+    },
+    {
+      "id": "zenodo_research",
+      "status": "available",
+      "last_error": null
+    }
+  ],
+  "limitations": [
+    "2025海南三学段明示生师比及市县年度表未取得；未推造",
+    "全国公报不含全部省份及学校逐校数据，本期只有全国/海南/年鉴18市县",
+    "2门课程实时HTTP500；使用本轮已实际下载的HTTP200原件重放，保留最新访问错误",
+    "一条培训HTML重试连接失败，使用已采集HTML/PDF原件；不是再次实时HTTP成功",
+    "开放问卷为印度尼西亚样本；量表端点未明确，1—5为演示质检假设，7分记录隔离待确认",
+    "Mendeley下载节点TLS失败，未取得其文件，未导入宣称的7415样本",
+    "原文未明示的学时、费用、日期、认定资格仍保留未知",
+    "未获取或替代本校教师日志、培训完成、复测数据"
+  ],
+  "validation": {
+    "backend_pytest": {
+      "passed": 44,
+      "duration_seconds": 24.91
+    },
+    "frontend_vitest": {
+      "passed": 10,
+      "files": 6
+    },
+    "production_build": "passed",
+    "browser_viewports": [
+      [
+        1366,
+        768
+      ],
+      [
+        1920,
+        1080
+      ]
+    ],
+    "browser_errors": [],
+    "private_tables_verified": 13
+  },
+  "private_integrity_extended": {
+    "dim_teacher": {
+      "count": 500,
+      "sha256": "4a7377f4e6a87fb5778f0d5c09246b331ff8287107190519e608597ee465e3a3",
+      "unchanged": true
+    },
+    "dim_school": {
+      "count": 24,
+      "sha256": "f80257975459f4779c833349c972c12428e0c4addd18d08a97ceee1bbc15f100",
+      "unchanged": true
+    },
+    "fact_tool_usage": {
+      "count": 11712,
+      "sha256": "55e39591c84831cea01d0817bf49bbd1864d91b85165ce8f97a5a97a98403f07",
+      "unchanged": true
+    },
+    "fact_ai_scene": {
+      "count": 17784,
+      "sha256": "9fffcc924f0eb29c1a8ed8f39954c65d974aea1390bac049a114c682d8fde0a0",
+      "unchanged": true
+    },
+    "fact_questionnaire": {
+      "count": 2928,
+      "sha256": "65502d5d8d15198db1738d2e6f0f333556fa611eecc9e656a4ef237716c6de20",
+      "unchanged": true
+    },
+    "fact_training": {
+      "count": 1436,
+      "sha256": "e25e92757c49c69f1065e497726c6b64094386546102d5563342ac03c28da698",
+      "unchanged": true
+    },
+    "source_observations": {
+      "count": 3000,
+      "sha256": "85dc576b0174daca8c9f98c226cd62d46a1c4b8b368b480d305cabe20455fe95",
+      "unchanged": true
+    },
+    "system_settings": {
+      "count": 1,
+      "sha256": "4c79b77f24d701212a99bcb9ee62f53383bc2649f76b859c898d80704de43c46",
+      "unchanged": true
+    },
+    "dws_evaluations": {
+      "count": 1063,
+      "sha256": "82941e6c007c87f0488c079833d9c84be9e2cdc37fc306420b2ca5751d0e210f",
+      "unchanged": true
+    },
+    "dws_portraits": {
+      "count": 807,
+      "sha256": "4a5ccb468c0204d960fcdc50a9b5c79ed29d52ae706a37534d6bb0297c874650",
+      "unchanged": true
+    },
+    "dws_development_indices": {
+      "count": 807,
+      "sha256": "5cc38dff719cd2983bdcfb5e716c4d34db61c11170f7076e01fc3bef736cea47",
+      "unchanged": true
+    },
+    "path_recommendations": {
+      "count": 4,
+      "sha256": "7190b8c19458e7ddd23ca48a6166d1ca96516846a43b8a8b52ad1323819ce32a",
+      "unchanged": true
+    },
+    "improvement_tasks": {
+      "count": 12,
+      "sha256": "407350c8a7c0aa05373e1d248b2282fa947c1f62688638c7421f9883bf744dae",
+      "unchanged": true
+    }
+  }
+}

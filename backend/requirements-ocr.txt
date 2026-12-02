@@ -1,0 +1,3 @@
+-r requirements.txt
+# 扫描版PDF识别；可选安装，缺失时保留“待OCR”，不影响原主系统启动。
+rapidocr-onnxruntime>=1.4.4,<2

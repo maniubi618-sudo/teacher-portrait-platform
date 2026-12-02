@@ -1,0 +1,4 @@
+# Optional only; core system must not import these at startup.
+libpysal>=4.12,<5
+esda>=2.6,<3
+semopy>=2.3,<3

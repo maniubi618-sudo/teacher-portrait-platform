@@ -1,0 +1,683 @@
+{
+  "tested_at": "2026-11-14T10:43:23.618894+00:00",
+  "checks": [
+    {
+      "check": "admin登录",
+      "passed": true
+    },
+    {
+      "check": "school_admin登录",
+      "passed": true
+    },
+    {
+      "check": "researcher登录",
+      "passed": true
+    },
+    {
+      "check": "teacher登录",
+      "passed": true
+    },
+    {
+      "check": "authority登录",
+      "passed": true
+    },
+    {
+      "check": "/collection/sources · admin",
+      "passed": true
+    },
+    {
+      "check": "登记来源齐全",
+      "passed": true
+    },
+    {
+      "check": "候选教育厅未混入成功采集",
+      "passed": true
+    },
+    {
+      "check": "/collection/status · admin",
+      "passed": true
+    },
+    {
+      "check": "服务真实心跳在线",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN&year=2023&education_stage=primary · admin",
+      "passed": true
+    },
+    {
+      "check": "CN/2023/primary四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "CN/2023/primary三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN&year=2023&education_stage=junior · admin",
+      "passed": true
+    },
+    {
+      "check": "CN/2023/junior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "CN/2023/junior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN&year=2023&education_stage=senior · admin",
+      "passed": true
+    },
+    {
+      "check": "CN/2023/senior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "CN/2023/senior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN&year=2024&education_stage=primary · admin",
+      "passed": true
+    },
+    {
+      "check": "CN/2024/primary四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "CN/2024/primary三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN&year=2024&education_stage=junior · admin",
+      "passed": true
+    },
+    {
+      "check": "CN/2024/junior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "CN/2024/junior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN&year=2024&education_stage=senior · admin",
+      "passed": true
+    },
+    {
+      "check": "CN/2024/senior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "CN/2024/senior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN&year=2025&education_stage=primary · admin",
+      "passed": true
+    },
+    {
+      "check": "CN/2025/primary四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "CN/2025/primary三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN&year=2025&education_stage=junior · admin",
+      "passed": true
+    },
+    {
+      "check": "CN/2025/junior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "CN/2025/junior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN&year=2025&education_stage=senior · admin",
+      "passed": true
+    },
+    {
+      "check": "CN/2025/senior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "CN/2025/senior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=460000&year=2023&education_stage=primary · admin",
+      "passed": true
+    },
+    {
+      "check": "460000/2023/primary四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "460000/2023/primary三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=460000&year=2023&education_stage=junior · admin",
+      "passed": true
+    },
+    {
+      "check": "460000/2023/junior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "460000/2023/junior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=460000&year=2023&education_stage=senior · admin",
+      "passed": true
+    },
+    {
+      "check": "460000/2023/senior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "460000/2023/senior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=460000&year=2024&education_stage=primary · admin",
+      "passed": true
+    },
+    {
+      "check": "460000/2024/primary四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "460000/2024/primary三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=460000&year=2024&education_stage=junior · admin",
+      "passed": true
+    },
+    {
+      "check": "460000/2024/junior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "460000/2024/junior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=460000&year=2024&education_stage=senior · admin",
+      "passed": true
+    },
+    {
+      "check": "460000/2024/senior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "460000/2024/senior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=460000&year=2025&education_stage=primary · admin",
+      "passed": true
+    },
+    {
+      "check": "460000/2025/primary四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "460000/2025/primary三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=460000&year=2025&education_stage=junior · admin",
+      "passed": true
+    },
+    {
+      "check": "460000/2025/junior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "460000/2025/junior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=460000&year=2025&education_stage=senior · admin",
+      "passed": true
+    },
+    {
+      "check": "460000/2025/senior四指标及来源",
+      "passed": true
+    },
+    {
+      "check": "460000/2025/senior三类规模统计有效",
+      "passed": true
+    },
+    {
+      "check": "72个统计单元/69个值/3个缺项",
+      "passed": true
+    },
+    {
+      "check": "/public/resources?page_size=100 · admin",
+      "passed": true
+    },
+    {
+      "check": "至少一条真实培训公告",
+      "passed": true
+    },
+    {
+      "check": "8条培训公告PDF均有提取状态",
+      "passed": true
+    },
+    {
+      "check": "/public/resources?eligible=true&page_size=100 · admin",
+      "passed": true
+    },
+    {
+      "check": "外地定向/过期/报道未列入个人参考",
+      "passed": true
+    },
+    {
+      "check": "/collection/runs?page_size=100 · admin",
+      "passed": true
+    },
+    {
+      "check": "教育部/海南/培训均有实时成功记录",
+      "passed": true
+    },
+    {
+      "check": "全国及海南重复采集无新增",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN · admin",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN · school_admin",
+      "passed": true
+    },
+    {
+      "check": "school_admin不可管理采集",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN · researcher",
+      "passed": true
+    },
+    {
+      "check": "researcher不可管理采集",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN · teacher",
+      "passed": true
+    },
+    {
+      "check": "teacher不可管理采集",
+      "passed": true
+    },
+    {
+      "check": "/public/statistics?region=CN · authority",
+      "passed": true
+    },
+    {
+      "check": "authority不可管理采集",
+      "passed": true
+    },
+    {
+      "check": "教师不能借参考接口读取他人上下文",
+      "passed": true
+    },
+    {
+      "check": "statistics实际XLSX可打开",
+      "passed": true
+    },
+    {
+      "check": "resources实际XLSX可打开",
+      "passed": true
+    },
+    {
+      "check": "个人仓库未改变：dim_teacher",
+      "passed": true
+    },
+    {
+      "check": "个人仓库未改变：dim_school",
+      "passed": true
+    },
+    {
+      "check": "个人仓库未改变：fact_tool_usage",
+      "passed": true
+    },
+    {
+      "check": "个人仓库未改变：fact_ai_scene",
+      "passed": true
+    },
+    {
+      "check": "个人仓库未改变：fact_questionnaire",
+      "passed": true
+    },
+    {
+      "check": "个人仓库未改变：fact_training",
+      "passed": true
+    },
+    {
+      "check": "个人仓库未改变：source_observations",
+      "passed": true
+    },
+    {
+      "check": "个人仓库未改变：system_settings",
+      "passed": true
+    }
+  ],
+  "total": 93,
+  "passed": 93,
+  "current_statistic_cells": 72,
+  "valid_values": 69,
+  "resources": 16,
+  "private_integrity": {
+    "dim_teacher": {
+      "count": 500,
+      "sha256": "4a7377f4e6a87fb5778f0d5c09246b331ff8287107190519e608597ee465e3a3",
+      "unchanged": true
+    },
+    "dim_school": {
+      "count": 24,
+      "sha256": "f80257975459f4779c833349c972c12428e0c4addd18d08a97ceee1bbc15f100",
+      "unchanged": true
+    },
+    "fact_tool_usage": {
+      "count": 11712,
+      "sha256": "55e39591c84831cea01d0817bf49bbd1864d91b85165ce8f97a5a97a98403f07",
+      "unchanged": true
+    },
+    "fact_ai_scene": {
+      "count": 17784,
+      "sha256": "9fffcc924f0eb29c1a8ed8f39954c65d974aea1390bac049a114c682d8fde0a0",
+      "unchanged": true
+    },
+    "fact_questionnaire": {
+      "count": 2928,
+      "sha256": "65502d5d8d15198db1738d2e6f0f333556fa611eecc9e656a4ef237716c6de20",
+      "unchanged": true
+    },
+    "fact_training": {
+      "count": 1436,
+      "sha256": "e25e92757c49c69f1065e497726c6b64094386546102d5563342ac03c28da698",
+      "unchanged": true
+    },
+    "source_observations": {
+      "count": 3000,
+      "sha256": "85dc576b0174daca8c9f98c226cd62d46a1c4b8b368b480d305cabe20455fe95",
+      "unchanged": true
+    },
+    "system_settings": {
+      "count": 1,
+      "sha256": "4c79b77f24d701212a99bcb9ee62f53383bc2649f76b859c898d80704de43c46",
+      "unchanged": true
+    }
+  },
+  "limitations": [
+    "OCR仍需原图核验；未知费用、学时与发布日期保持缺失；2025海南生师比未取得",
+    "海南教育厅403候选源未启用",
+    "仅登记入口与本次目录页，不宣称全量"
+  ],
+  "live_runs": [
+    {
+      "id": "b736d665be1f404bbf475187f6eb42f1",
+      "source_id": "qiongzhong_bulletin",
+      "status": "no_updates",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 0,
+        "processed": 1,
+        "quality_issues": 3,
+        "unchanged": 1,
+        "updated": 0
+      }
+    },
+    {
+      "id": "ff08931d82d248d789b4758237f1a630",
+      "source_id": "sanya_bulletin",
+      "status": "no_updates",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 0,
+        "processed": 1,
+        "quality_issues": 9,
+        "unchanged": 1,
+        "updated": 0
+      }
+    },
+    {
+      "id": "3f61241a52844f67a5be7ce59558453c",
+      "source_id": "haikou_bulletin",
+      "status": "no_updates",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 0,
+        "processed": 1,
+        "quality_issues": 0,
+        "unchanged": 1,
+        "updated": 0
+      }
+    },
+    {
+      "id": "cc5e8ba72cb54504b84fa589bc9a2eef",
+      "source_id": "cse_ai_seminar",
+      "status": "succeeded",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 1,
+        "processed": 1,
+        "quality_issues": 0,
+        "unchanged": 0,
+        "updated": 0
+      }
+    },
+    {
+      "id": "db17c96eff354378b671142f0121a688",
+      "source_id": "qiongzhong_bulletin",
+      "status": "succeeded",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 1,
+        "processed": 1,
+        "quality_issues": 3,
+        "unchanged": 0,
+        "updated": 0
+      }
+    },
+    {
+      "id": "042b09544ded416d99c2933247cd1898",
+      "source_id": "baoting_bulletin",
+      "status": "succeeded",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 0,
+        "processed": 1,
+        "quality_issues": 9,
+        "unchanged": 0,
+        "updated": 1
+      }
+    },
+    {
+      "id": "cac8299edfb74a72972ecc6963251b46",
+      "source_id": "dingan_bulletin",
+      "status": "succeeded",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 0,
+        "processed": 1,
+        "quality_issues": 6,
+        "unchanged": 0,
+        "updated": 1
+      }
+    },
+    {
+      "id": "9ae2b2456b5b48778c6159291276a955",
+      "source_id": "lingao_bulletin",
+      "status": "succeeded",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 0,
+        "processed": 1,
+        "quality_issues": 4,
+        "unchanged": 0,
+        "updated": 1
+      }
+    },
+    {
+      "id": "5545f6e42ae9484aacc92aba1362379d",
+      "source_id": "dongfang_bulletin",
+      "status": "succeeded",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 0,
+        "processed": 1,
+        "quality_issues": 9,
+        "unchanged": 0,
+        "updated": 1
+      }
+    },
+    {
+      "id": "0bba85f094e34e458f3dc54473f4127e",
+      "source_id": "wanning_bulletin",
+      "status": "succeeded",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 0,
+        "processed": 1,
+        "quality_issues": 7,
+        "unchanged": 0,
+        "updated": 1
+      }
+    },
+    {
+      "id": "07cf91e62a4a43dab9bff3122377b6cc",
+      "source_id": "changjiang_bulletin",
+      "status": "succeeded",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 0,
+        "processed": 1,
+        "quality_issues": 9,
+        "unchanged": 0,
+        "updated": 1
+      }
+    },
+    {
+      "id": "03eaf9ff8cef4c6e8be81242566c4e11",
+      "source_id": "chengmai_bulletin",
+      "status": "succeeded",
+      "report": {
+        "coverage": {
+          "directory_pages": 0,
+          "limit_reached": false,
+          "max_details": 30,
+          "note": "仅覆盖登记入口与本次发现页面，不宣称全网全量",
+          "statistics_since": 2023
+        },
+        "discovered": 1,
+        "failed": 0,
+        "new": 0,
+        "processed": 1,
+        "quality_issues": 9,
+        "unchanged": 0,
+        "updated": 1
+      }
+    }
+  ]
+}

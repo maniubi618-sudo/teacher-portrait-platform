@@ -1,0 +1,67 @@
+{
+  "dim_teacher": {
+    "count": 500,
+    "sha256": "4a7377f4e6a87fb5778f0d5c09246b331ff8287107190519e608597ee465e3a3",
+    "unchanged": true
+  },
+  "dim_school": {
+    "count": 24,
+    "sha256": "f80257975459f4779c833349c972c12428e0c4addd18d08a97ceee1bbc15f100",
+    "unchanged": true
+  },
+  "fact_tool_usage": {
+    "count": 11712,
+    "sha256": "55e39591c84831cea01d0817bf49bbd1864d91b85165ce8f97a5a97a98403f07",
+    "unchanged": true
+  },
+  "fact_ai_scene": {
+    "count": 17784,
+    "sha256": "9fffcc924f0eb29c1a8ed8f39954c65d974aea1390bac049a114c682d8fde0a0",
+    "unchanged": true
+  },
+  "fact_questionnaire": {
+    "count": 2928,
+    "sha256": "65502d5d8d15198db1738d2e6f0f333556fa611eecc9e656a4ef237716c6de20",
+    "unchanged": true
+  },
+  "fact_training": {
+    "count": 1436,
+    "sha256": "e25e92757c49c69f1065e497726c6b64094386546102d5563342ac03c28da698",
+    "unchanged": true
+  },
+  "source_observations": {
+    "count": 3000,
+    "sha256": "85dc576b0174daca8c9f98c226cd62d46a1c4b8b368b480d305cabe20455fe95",
+    "unchanged": true
+  },
+  "system_settings": {
+    "count": 1,
+    "sha256": "4c79b77f24d701212a99bcb9ee62f53383bc2649f76b859c898d80704de43c46",
+    "unchanged": true
+  },
+  "dws_evaluations": {
+    "count": 1063,
+    "sha256": "82941e6c007c87f0488c079833d9c84be9e2cdc37fc306420b2ca5751d0e210f",
+    "unchanged": true
+  },
+  "dws_portraits": {
+    "count": 807,
+    "sha256": "4a5ccb468c0204d960fcdc50a9b5c79ed29d52ae706a37534d6bb0297c874650",
+    "unchanged": true
+  },
+  "dws_development_indices": {
+    "count": 807,
+    "sha256": "5cc38dff719cd2983bdcfb5e716c4d34db61c11170f7076e01fc3bef736cea47",
+    "unchanged": true
+  },
+  "path_recommendations": {
+    "count": 4,
+    "sha256": "7190b8c19458e7ddd23ca48a6166d1ca96516846a43b8a8b52ad1323819ce32a",
+    "unchanged": true
+  },
+  "improvement_tasks": {
+    "count": 12,
+    "sha256": "407350c8a7c0aa05373e1d248b2282fa947c1f62688638c7421f9883bf744dae",
+    "unchanged": true
+  }
+}

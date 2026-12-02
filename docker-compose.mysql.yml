@@ -1,0 +1,21 @@
+# Optional MySQL 8 service; set MYSQL_PASSWORD and MYSQL_ROOT_PASSWORD first.
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      - MYSQL_DATABASE=teacher_portrait
+      - MYSQL_USER=teacher_app
+      - MYSQL_PASSWORD
+      - MYSQL_ROOT_PASSWORD
+    ports:
+      - "127.0.0.1:3306:3306"
+    volumes:
+      - teacher_mysql:/var/lib/mysql
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+volumes:
+  teacher_mysql:

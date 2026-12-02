@@ -1,0 +1,3399 @@
+{
+  "checked_at": "2026-11-14T18:45:58.963523+08:00",
+  "checks": [
+    "primary/schools显示18个市县明细",
+    "primary/schools覆盖数和数据一致",
+    "primary/schools无统一年鉴排名",
+    "primary/teachers显示18个市县明细",
+    "primary/teachers覆盖数和数据一致",
+    "primary/teachers无统一年鉴排名",
+    "primary/students显示18个市县明细",
+    "primary/students覆盖数和数据一致",
+    "primary/students无统一年鉴排名",
+    "primary/student_teacher_ratio显示18个市县明细",
+    "primary/student_teacher_ratio覆盖数和数据一致",
+    "primary/student_teacher_ratio无统一年鉴排名",
+    "2023/primary/schools年鉴排名完整",
+    "2023/primary/teachers年鉴排名完整",
+    "2023/primary/students年鉴排名完整",
+    "2024/primary/schools年鉴排名完整",
+    "2024/primary/teachers年鉴排名完整",
+    "2024/primary/students年鉴排名完整",
+    "海南/primary生师比未知",
+    "junior/schools显示18个市县明细",
+    "junior/schools覆盖数和数据一致",
+    "junior/schools无统一年鉴排名",
+    "junior/teachers显示18个市县明细",
+    "junior/teachers覆盖数和数据一致",
+    "junior/teachers无统一年鉴排名",
+    "junior/students显示18个市县明细",
+    "junior/students覆盖数和数据一致",
+    "junior/students无统一年鉴排名",
+    "junior/student_teacher_ratio显示18个市县明细",
+    "junior/student_teacher_ratio覆盖数和数据一致",
+    "junior/student_teacher_ratio无统一年鉴排名",
+    "2023/junior/schools年鉴排名完整",
+    "2023/junior/teachers年鉴排名完整",
+    "2023/junior/students年鉴排名完整",
+    "2024/junior/schools年鉴排名完整",
+    "2024/junior/teachers年鉴排名完整",
+    "2024/junior/students年鉴排名完整",
+    "海南/junior生师比未知",
+    "senior/schools显示18个市县明细",
+    "senior/schools覆盖数和数据一致",
+    "senior/schools无统一年鉴排名",
+    "senior/teachers显示18个市县明细",
+    "senior/teachers覆盖数和数据一致",
+    "senior/teachers无统一年鉴排名",
+    "senior/students显示18个市县明细",
+    "senior/students覆盖数和数据一致",
+    "senior/students无统一年鉴排名",
+    "senior/student_teacher_ratio显示18个市县明细",
+    "senior/student_teacher_ratio覆盖数和数据一致",
+    "senior/student_teacher_ratio无统一年鉴排名",
+    "2023/senior/schools年鉴排名完整",
+    "2023/senior/teachers年鉴排名完整",
+    "2023/senior/students年鉴排名完整",
+    "2024/senior/schools年鉴排名完整",
+    "2024/senior/teachers年鉴排名完整",
+    "2024/senior/students年鉴排名完整",
+    "海南/senior生师比未知",
+    "海口初中值与公报逐项吻合",
+    "海口值附PDF页码",
+    "csv市县导出值与证据逐行对应",
+    "xlsx市县导出值与证据逐行对应",
+    "临高异常原值保留并标待核",
+    "屯昌县小学教学点口径单列",
+    "三亚高中阶段合计与普通高中分开",
+    "行动计划及生成/落款日期保留",
+    "海师研修通知保留截止和已结束信息",
+    "教发中心入口及原公告可追溯",
+    "中国教育学会活动报名截止来源",
+    "haikou_bulletin原件摘要匹配",
+    "qionghai_bulletin原件摘要匹配",
+    "danzhou_bulletin原件摘要匹配",
+    "sanya_bulletin原件摘要匹配",
+    "tunchang_bulletin原件摘要匹配",
+    "wenchang_bulletin原件摘要匹配",
+    "ledong_bulletin原件摘要匹配",
+    "chengmai_bulletin原件摘要匹配",
+    "changjiang_bulletin原件摘要匹配",
+    "wanning_bulletin原件摘要匹配",
+    "dongfang_bulletin原件摘要匹配",
+    "lingao_bulletin原件摘要匹配",
+    "dingan_bulletin原件摘要匹配",
+    "baoting_bulletin原件摘要匹配",
+    "qiongzhong_bulletin原件摘要匹配",
+    "moe_ai_2026原件摘要匹配",
+    "smartedu_teacher_center原件摘要匹配",
+    "hainnu_ai_training原件摘要匹配",
+    "cse_ai_seminar原件摘要匹配",
+    "haikou_bulletin实时重采去重",
+    "sanya_bulletin实时重采去重",
+    "qiongzhong_bulletin实时重采去重",
+    "dim_teacher与本轮备份一致",
+    "dim_school与本轮备份一致",
+    "fact_tool_usage与本轮备份一致",
+    "fact_ai_scene与本轮备份一致",
+    "fact_questionnaire与本轮备份一致",
+    "fact_training与本轮备份一致",
+    "source_observations与本轮备份一致",
+    "system_settings与本轮备份一致",
+    "dws_evaluations与本轮备份一致",
+    "dws_portraits与本轮备份一致",
+    "dws_development_indices与本轮备份一致",
+    "path_recommendations与本轮备份一致",
+    "improvement_tasks与本轮备份一致"
+  ],
+  "coverage": {
+    "primary": {
+      "schools": 10,
+      "student_teacher_ratio": 0,
+      "students": 14,
+      "teachers": 7
+    },
+    "junior": {
+      "schools": 9,
+      "student_teacher_ratio": 0,
+      "students": 13,
+      "teachers": 6
+    },
+    "senior": {
+      "schools": 9,
+      "student_teacher_ratio": 0,
+      "students": 10,
+      "teachers": 5
+    }
+  },
+  "county_fields": {
+    "海口市": {
+      "primary.schools": {
+        "value": 128.0,
+        "raw_value": "128",
+        "raw_unit": "所",
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf#page=1",
+        "evidence": "PDF第1页：普通小学128所，减少11所；专任教师1.57万人，增加18",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 125
+      },
+      "primary.teachers": {
+        "value": 15700.0,
+        "raw_value": "1.57",
+        "raw_unit": "万人",
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf#page=1",
+        "evidence": "PDF第1页：普通小学128所，减少11所；专任教师1.57万人，增加189人；在校生25.15万人，增加9",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取，单位换算沿用原文精度",
+        "version_id": 125
+      },
+      "primary.students": {
+        "value": 251500.0,
+        "raw_value": "25.15",
+        "raw_unit": "万人",
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf#page=1",
+        "evidence": "PDF第1页：普通小学128所，减少11所；专任教师1.57万人，增加189人；在校生25.15万人，增加973人；全年招生4.03万人，减少2",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取，单位换算沿用原文精度",
+        "version_id": 125
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 125
+      },
+      "junior.schools": {
+        "value": 75.0,
+        "raw_value": "75",
+        "raw_unit": "所",
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf#page=1",
+        "evidence": "PDF第1页：普通初中75所，专任教师9624人，增加655人；在校生1",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 125
+      },
+      "junior.teachers": {
+        "value": 9624.0,
+        "raw_value": "9624",
+        "raw_unit": "人",
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf#page=1",
+        "evidence": "PDF第1页：普通初中75所，专任教师9624人，增加655人；在校生12.64万人，增加7",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 125
+      },
+      "junior.students": {
+        "value": 126400.0,
+        "raw_value": "12.64",
+        "raw_unit": "万人",
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf#page=1",
+        "evidence": "PDF第1页：普通初中75所，专任教师9624人，增加655人；在校生12.64万人，增加7825人；全年招生4.45万人，增加",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取，单位换算沿用原文精度",
+        "version_id": 125
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 125
+      },
+      "senior.schools": {
+        "value": 40.0,
+        "raw_value": "40",
+        "raw_unit": "所",
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf#page=1",
+        "evidence": "PDF第1页：普通高中40所，专任教师5301人，增加77人；在校生6.",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 125
+      },
+      "senior.teachers": {
+        "value": 5301.0,
+        "raw_value": "5301",
+        "raw_unit": "人",
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf#page=1",
+        "evidence": "PDF第1页：普通高中40所，专任教师5301人，增加77人；在校生6.99万人，增加284",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 125
+      },
+      "senior.students": {
+        "value": 69900.0,
+        "raw_value": "6.99",
+        "raw_unit": "万人",
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf#page=1",
+        "evidence": "PDF第1页：普通高中40所，专任教师5301人，增加77人；在校生6.99万人，增加2848人；全年招生2.41万人，增加",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取，单位换算沿用原文精度",
+        "version_id": 125
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence_url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 125
+      }
+    },
+    "三亚市": {
+      "primary.schools": {
+        "value": 105.0,
+        "raw_value": "105",
+        "raw_unit": "所",
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42/images/bfbecb06941c436e8e3c01d149b56bfa.png",
+        "evidence": "原图第12页：小学105所",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原图逐项核对",
+        "version_id": 129
+      },
+      "primary.teachers": {
+        "value": 5638.0,
+        "raw_value": "5638",
+        "raw_unit": "人",
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42/images/bfbecb06941c436e8e3c01d149b56bfa.png",
+        "evidence": "原图第12页：专任教师分项，小学教师5638人",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原图逐项核对",
+        "version_id": 129
+      },
+      "primary.students": {
+        "value": 84443.0,
+        "raw_value": "84443",
+        "raw_unit": "人",
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42/images/bfbecb06941c436e8e3c01d149b56bfa.png",
+        "evidence": "原图第12页：在校学生分项，小学学生84443人",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原图逐项核对",
+        "version_id": 129
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 129
+      },
+      "junior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "普通中学校数合计，未分初中和普通高中",
+        "version_id": 129
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "普通中学教师合计，未分初中和普通高中",
+        "version_id": 129
+      },
+      "junior.students": {
+        "value": 41642.0,
+        "raw_value": "41642",
+        "raw_unit": "人",
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42/images/bfbecb06941c436e8e3c01d149b56bfa.png",
+        "evidence": "原图第12页：在校学生分项，初中学生41642人",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原图逐项核对",
+        "version_id": 129
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 129
+      },
+      "senior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "普通中学校数合计，未分初中和普通高中",
+        "version_id": 129
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "普通中学教师合计，未分初中和普通高中",
+        "version_id": 129
+      },
+      "senior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "高中阶段学生数包含更广范围，未明示普通高中在校生数",
+        "version_id": 129
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence_url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 129
+      }
+    },
+    "儋州市": {
+      "primary.schools": {
+        "value": 145.0,
+        "raw_value": "145",
+        "raw_unit": "所",
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": "普通小学145所，招生13629人，比上年下降6.3%，在校",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 127
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 127
+      },
+      "primary.students": {
+        "value": 89881.0,
+        "raw_value": "89881",
+        "raw_unit": "人",
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": "普通小学145所，招生13629人，比上年下降6.3%，在校生89881人，比上年下降3.2%；",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 127
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 127
+      },
+      "junior.schools": {
+        "value": 39.0,
+        "raw_value": "39",
+        "raw_unit": "所",
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": "普通初中39所，招生16682人，比上年增长1.5%，在校",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 127
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 127
+      },
+      "junior.students": {
+        "value": 48771.0,
+        "raw_value": "48771",
+        "raw_unit": "人",
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": "普通初中39所，招生16682人，比上年增长1.5%，在校生48771人，比上年增长4.2%；",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 127
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 127
+      },
+      "senior.schools": {
+        "value": 18.0,
+        "raw_value": "18",
+        "raw_unit": "所",
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": "普通高中18所，招生9650人，比上年下降2.1%，在校生",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 127
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 127
+      },
+      "senior.students": {
+        "value": 27653.0,
+        "raw_value": "27653",
+        "raw_unit": "人",
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": "普通高中18所，招生9650人，比上年下降2.1%，在校生27653人，比上年增长4.2%；",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 127
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence_url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 127
+      }
+    },
+    "五指山市": {
+      "primary.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "primary.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      }
+    },
+    "琼海市": {
+      "primary.schools": {
+        "value": 78.0,
+        "raw_value": "78",
+        "raw_unit": "所",
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": "普通小学78所，专任教师2774人，下降2.8%；招生56",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 126
+      },
+      "primary.teachers": {
+        "value": 2774.0,
+        "raw_value": "2774",
+        "raw_unit": "人",
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": "普通小学78所，专任教师2774人，下降2.8%；招生5656人，下降4.6%",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 126
+      },
+      "primary.students": {
+        "value": 38838.0,
+        "raw_value": "38838",
+        "raw_unit": "人",
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": "普通小学78所，专任教师2774人，下降2.8%；招生5656人，下降4.6%；在校学生38838人，下降5.3%；毕业生7887人，增长3.1",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 126
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 126
+      },
+      "junior.schools": {
+        "value": 19.0,
+        "raw_value": "19",
+        "raw_unit": "所",
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": "普通初中19所，专任教师1750人，增长0.2%；招生80",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 126
+      },
+      "junior.teachers": {
+        "value": 1750.0,
+        "raw_value": "1750",
+        "raw_unit": "人",
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": "普通初中19所，专任教师1750人，增长0.2%；招生8004人，增长1.7%",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 126
+      },
+      "junior.students": {
+        "value": 23382.0,
+        "raw_value": "23382",
+        "raw_unit": "人",
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": "普通初中19所，专任教师1750人，增长0.2%；招生8004人，增长1.7%；在校学生23382人，增长0.9%；毕业生7681人，增长1.4",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 126
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 126
+      },
+      "senior.schools": {
+        "value": 10.0,
+        "raw_value": "10",
+        "raw_unit": "所",
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": "普通高中10所，专任教师1120人，比上年增长2.1%；招",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 126
+      },
+      "senior.teachers": {
+        "value": 1120.0,
+        "raw_value": "1120",
+        "raw_unit": "人",
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": "普通高中10所，专任教师1120人，比上年增长2.1%；招生4926人，增长1",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 126
+      },
+      "senior.students": {
+        "value": 14278.0,
+        "raw_value": "14278",
+        "raw_unit": "人",
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": "普通高中10所，专任教师1120人，比上年增长2.1%；招生4926人，增长1.3%；在校学生14278人，增长2.9%；毕业生4233人，与上年持平",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 126
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence_url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 126
+      }
+    },
+    "文昌市": {
+      "primary.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "同一学段和指标出现口径差异或不一致数值，待核实",
+        "version_id": 130
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 130
+      },
+      "primary.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 130
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 130
+      },
+      "junior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 130
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 130
+      },
+      "junior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 130
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 130
+      },
+      "senior.schools": {
+        "value": 7.0,
+        "raw_value": "7",
+        "raw_unit": "所",
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": "有7所普通高中学校，在校学生11941人，",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 130
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 130
+      },
+      "senior.students": {
+        "value": 11941.0,
+        "raw_value": "11941",
+        "raw_unit": "人",
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": "普通高中学校，在校学生11941人，",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 130
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence_url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 130
+      }
+    },
+    "万宁市": {
+      "primary.schools": {
+        "value": 73.0,
+        "raw_value": "73",
+        "raw_unit": "所",
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": "普通小学73所(公办66所、民办7所);",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取。(公办66所、民办7所)",
+        "version_id": 134
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 134
+      },
+      "primary.students": {
+        "value": 40764.0,
+        "raw_value": "40764",
+        "raw_unit": "人",
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": "小学阶段招生5913人，在校生40764人。",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 134
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 134
+      },
+      "junior.schools": {
+        "value": 26.0,
+        "raw_value": "26",
+        "raw_unit": "所",
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": "普通初中26所，",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 134
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 134
+      },
+      "junior.students": {
+        "value": 23952.0,
+        "raw_value": "23952",
+        "raw_unit": "人",
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": "初中阶段招生8288人、在校生23952人，",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 134
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 134
+      },
+      "senior.schools": {
+        "value": 8.0,
+        "raw_value": "8",
+        "raw_unit": "所",
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": "普通高中8所，",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 134
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 134
+      },
+      "senior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 134
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence_url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 134
+      }
+    },
+    "东方市": {
+      "primary.schools": {
+        "value": 111.0,
+        "raw_value": "111",
+        "raw_unit": "所",
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": "普通小学111所，在校学生38485人，减少896人;全年招",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 135
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 135
+      },
+      "primary.students": {
+        "value": 38485.0,
+        "raw_value": "38485",
+        "raw_unit": "人",
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": "普通小学111所，在校学生38485人，减少896人;全年招生5911人，增加11",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 135
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 135
+      },
+      "junior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 135
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 135
+      },
+      "junior.students": {
+        "value": 20441.0,
+        "raw_value": "20441",
+        "raw_unit": "人",
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": "初中在校学生20441人，增加667人;全年招生6932人，增加12",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 135
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 135
+      },
+      "senior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 135
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 135
+      },
+      "senior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 135
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence_url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 135
+      }
+    },
+    "定安县": {
+      "primary.schools": {
+        "value": 30.0,
+        "raw_value": "30",
+        "raw_unit": "所",
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": "普通小学（含九年一贯制、民办，不含教学点）30所，招生3129人，在校学生21735人。高中",
+        "statistic_status": "unspecified",
+        "statistic_status_evidence": null,
+        "note": "公报原文提取。（含九年一贯制、民办，不含教学点）",
+        "version_id": 137
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 137
+      },
+      "primary.students": {
+        "value": 21735.0,
+        "raw_value": "21735",
+        "raw_unit": "人",
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": "普通小学（含九年一贯制、民办，不含教学点）30所，招生3129人，在校学生21735人。高中、初中、小学阶段毛入学率分别为94%、",
+        "statistic_status": "unspecified",
+        "statistic_status_evidence": null,
+        "note": "公报原文提取",
+        "version_id": 137
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 137
+      },
+      "junior.schools": {
+        "value": 22.0,
+        "raw_value": "22",
+        "raw_unit": "所",
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": "普通初中（含完全中学、九年一贯制、民办）22所，招生4287人，在校学生13060人；",
+        "statistic_status": "unspecified",
+        "statistic_status_evidence": null,
+        "note": "公报原文提取。（含完全中学、九年一贯制、民办）",
+        "version_id": 137
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 137
+      },
+      "junior.students": {
+        "value": 13060.0,
+        "raw_value": "13060",
+        "raw_unit": "人",
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": "普通初中（含完全中学、九年一贯制、民办）22所，招生4287人，在校学生13060人；",
+        "statistic_status": "unspecified",
+        "statistic_status_evidence": null,
+        "note": "公报原文提取",
+        "version_id": 137
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 137
+      },
+      "senior.schools": {
+        "value": 4.0,
+        "raw_value": "4",
+        "raw_unit": "所",
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": "普通高中（含完全中学、民办）4所，招生2496人，在校学生7207人；",
+        "statistic_status": "unspecified",
+        "statistic_status_evidence": null,
+        "note": "公报原文提取。（含完全中学、民办）",
+        "version_id": 137
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 137
+      },
+      "senior.students": {
+        "value": 7207.0,
+        "raw_value": "7207",
+        "raw_unit": "人",
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": "普通高中（含完全中学、民办）4所，招生2496人，在校学生7207人；",
+        "statistic_status": "unspecified",
+        "statistic_status_evidence": null,
+        "note": "公报原文提取",
+        "version_id": 137
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence_url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 137
+      }
+    },
+    "屯昌县": {
+      "primary.schools": {
+        "value": null,
+        "raw_value": "43",
+        "raw_unit": "所",
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": "普通小学（含教学点）43所，减少12所，专任教师1478人，减少152",
+        "statistic_status": "withheld",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报小学校数含教学点，待取得普通小学校数",
+        "version_id": 128
+      },
+      "primary.teachers": {
+        "value": 1478.0,
+        "raw_value": "1478",
+        "raw_unit": "人",
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": "普通小学（含教学点）43所，减少12所，专任教师1478人，减少152人，在校学生21267人，减少1",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 128
+      },
+      "primary.students": {
+        "value": 21267.0,
+        "raw_value": "21267",
+        "raw_unit": "人",
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": "普通小学（含教学点）43所，减少12所，专任教师1478人，减少152人，在校学生21267人，减少1141人，全年招生3086人，减少2",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 128
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 128
+      },
+      "junior.schools": {
+        "value": 14.0,
+        "raw_value": "14",
+        "raw_unit": "所",
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": "普通初中14所（含九年一贯制学校），专任教师919人，减少",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取。（含九年一贯制学校）",
+        "version_id": 128
+      },
+      "junior.teachers": {
+        "value": 919.0,
+        "raw_value": "919",
+        "raw_unit": "人",
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": "普通初中14所（含九年一贯制学校），专任教师919人，减少11人，初中在校学生10041人，减少",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 128
+      },
+      "junior.students": {
+        "value": 10041.0,
+        "raw_value": "10041",
+        "raw_unit": "人",
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": "普通初中14所（含九年一贯制学校），专任教师919人，减少11人，初中在校学生10041人，减少377人，全年招生3351人，减少23",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 128
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 128
+      },
+      "senior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 128
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 128
+      },
+      "senior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 128
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence_url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 128
+      }
+    },
+    "澄迈县": {
+      "primary.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 132
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 132
+      },
+      "primary.students": {
+        "value": 42681.0,
+        "raw_value": "42681",
+        "raw_unit": "人",
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": "普通小学在校学生42681人，比上年下降1.4%。学前三年毛入园率达94",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报原文提取",
+        "version_id": 132
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 132
+      },
+      "junior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 132
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 132
+      },
+      "junior.students": {
+        "value": 23764.0,
+        "raw_value": "23764",
+        "raw_unit": "人",
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": "普通初中在校学生23764人，比上年增长2.3%；",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报原文提取",
+        "version_id": 132
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 132
+      },
+      "senior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 132
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 132
+      },
+      "senior.students": {
+        "value": 10044.0,
+        "raw_value": "10044",
+        "raw_unit": "人",
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": "普通高中在校学生10044人，比上年增长11.6%；",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报原文提取",
+        "version_id": 132
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence_url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预估数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 132
+      }
+    },
+    "临高县": {
+      "primary.schools": {
+        "value": 47.0,
+        "raw_value": "47",
+        "raw_unit": "所",
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": "普通小学47所，减少2所；专任教师58人；在校学生3433",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 136
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": "58",
+        "raw_unit": "人",
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": "普通小学47所，减少2所；专任教师58人；在校学生34330人，减少1581人；全年",
+        "statistic_status": "withheld",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报明示58人，数量异常，待发布方核实",
+        "version_id": 136
+      },
+      "primary.students": {
+        "value": 34330.0,
+        "raw_value": "34330",
+        "raw_unit": "人",
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": "普通小学47所，减少2所；专任教师58人；在校学生34330人，减少1581人；全年招生5060人，减少2",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 136
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 136
+      },
+      "junior.schools": {
+        "value": 22.0,
+        "raw_value": "22",
+        "raw_unit": "所",
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": "普通初中22所,专任教师1224人，,在校学生19464人",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 136
+      },
+      "junior.teachers": {
+        "value": 1224.0,
+        "raw_value": "1224",
+        "raw_unit": "人",
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": "普通初中22所,专任教师1224人，,在校学生19464人,全年招生6504人",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 136
+      },
+      "junior.students": {
+        "value": 19464.0,
+        "raw_value": "19464",
+        "raw_unit": "人",
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": "普通初中22所,专任教师1224人，,在校学生19464人,全年招生6504人,初中毛入学率99%，提",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 136
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 136
+      },
+      "senior.schools": {
+        "value": 5.0,
+        "raw_value": "5",
+        "raw_unit": "所",
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": "普通高中5所,专任教师616人,在校学生9899人，增加",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 136
+      },
+      "senior.teachers": {
+        "value": 616.0,
+        "raw_value": "616",
+        "raw_unit": "人",
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": "普通高中5所,专任教师616人,在校学生9899人，增加476人；全年招生",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 136
+      },
+      "senior.students": {
+        "value": 9899.0,
+        "raw_value": "9899",
+        "raw_unit": "人",
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": "普通高中5所,专任教师616人,在校学生9899人，增加476人；全年招生3826人，增加47",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 136
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence_url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 136
+      }
+    },
+    "白沙县": {
+      "primary.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "primary.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      }
+    },
+    "昌江县": {
+      "primary.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 133
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 133
+      },
+      "primary.students": {
+        "value": 18073.0,
+        "raw_value": "18073",
+        "raw_unit": "人",
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": "小学阶段在校生18073人（公办17405人，民办668人），",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报原文提取",
+        "version_id": 133
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 133
+      },
+      "junior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 133
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 133
+      },
+      "junior.students": {
+        "value": 9998.0,
+        "raw_value": "9998",
+        "raw_unit": "人",
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": "初中阶段在校生9998人（公办9731人，民办267人），",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报原文提取",
+        "version_id": 133
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 133
+      },
+      "senior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 133
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 133
+      },
+      "senior.students": {
+        "value": 5060.0,
+        "raw_value": "5060",
+        "raw_unit": "人",
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": "普通高中阶段在校生5060人（公办4274人，民办786人），职业教育中",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报原文提取",
+        "version_id": 133
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence_url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报大部分数据为初步核算数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 133
+      }
+    },
+    "乐东县": {
+      "primary.schools": {
+        "value": null,
+        "raw_value": "90",
+        "raw_unit": "所",
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": "小学90所（其中4所小学教学点），在校生34442人，",
+        "statistic_status": "withheld",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报小学校数含教学点，待取得普通小学校数",
+        "version_id": 131
+      },
+      "primary.teachers": {
+        "value": 2468.0,
+        "raw_value": "2468",
+        "raw_unit": "人",
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": "小学90所（其中4所小学教学点），在校生34442人，专任教师2468人，小学净入学率99.9%；",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 131
+      },
+      "primary.students": {
+        "value": 34442.0,
+        "raw_value": "34442",
+        "raw_unit": "人",
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": "小学90所（其中4所小学教学点），在校生34442人，专任教师2468人，小学净入学率99.9%",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 131
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 131
+      },
+      "junior.schools": {
+        "value": 22.0,
+        "raw_value": "22",
+        "raw_unit": "所",
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": "初中22所，在校生18696人，初中毛入学率105.2",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 131
+      },
+      "junior.teachers": {
+        "value": 1466.0,
+        "raw_value": "1466",
+        "raw_unit": "人",
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": "初中22所，在校生18696人，初中毛入学率105.2%，专任教师1466人；",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 131
+      },
+      "junior.students": {
+        "value": 18696.0,
+        "raw_value": "18696",
+        "raw_unit": "人",
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": "初中22所，在校生18696人，初中毛入学率105.2%，专任教师1466",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 131
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 131
+      },
+      "senior.schools": {
+        "value": 5.0,
+        "raw_value": "5",
+        "raw_unit": "所",
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": "普通高中5所，在校生9663人，专任教师751人；",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 131
+      },
+      "senior.teachers": {
+        "value": 751.0,
+        "raw_value": "751",
+        "raw_unit": "人",
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": "普通高中5所，在校生9663人，专任教师751人；",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 131
+      },
+      "senior.students": {
+        "value": 9663.0,
+        "raw_value": "9663",
+        "raw_unit": "人",
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": "普通高中5所，在校生9663人，专任教师751人；",
+        "statistic_status": "preliminary",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报原文提取",
+        "version_id": 131
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence_url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "公报中各项统计数据为初步统计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 131
+      }
+    },
+    "陵水县": {
+      "primary.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "primary.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "primary.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": null,
+        "evidence_url": null,
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "该年度未取得此字段",
+        "version_id": null
+      }
+    },
+    "保亭县": {
+      "primary.schools": {
+        "value": 23.0,
+        "raw_value": "23",
+        "raw_unit": "所",
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": "小学数量23所，",
+        "statistic_status": "unspecified",
+        "statistic_status_evidence": null,
+        "note": "公报原文提取",
+        "version_id": 138
+      },
+      "primary.teachers": {
+        "value": 798.0,
+        "raw_value": "798",
+        "raw_unit": "人",
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": "小学专任教师数798人，",
+        "statistic_status": "unspecified",
+        "statistic_status_evidence": null,
+        "note": "公报原文提取",
+        "version_id": 138
+      },
+      "primary.students": {
+        "value": 11256.0,
+        "raw_value": "11256",
+        "raw_unit": "人",
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": "小学在校生人数11256人，",
+        "statistic_status": "unspecified",
+        "statistic_status_evidence": null,
+        "note": "公报原文提取",
+        "version_id": 138
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 138
+      },
+      "junior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 138
+      },
+      "junior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 138
+      },
+      "junior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 138
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 138
+      },
+      "senior.schools": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 138
+      },
+      "senior.teachers": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 138
+      },
+      "senior.students": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 138
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence_url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": null,
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 138
+      }
+    },
+    "琼中县": {
+      "primary.schools": {
+        "value": 23.0,
+        "raw_value": "23",
+        "raw_unit": "所",
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": "普通小学23所；专任教师1046人，减少77人；在校学生1",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 139
+      },
+      "primary.teachers": {
+        "value": 1046.0,
+        "raw_value": "1046",
+        "raw_unit": "人",
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": "普通小学23所；专任教师1046人，减少77人；在校学生13159人，减少86",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 139
+      },
+      "primary.students": {
+        "value": 13159.0,
+        "raw_value": "13159",
+        "raw_unit": "人",
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": "普通小学23所；专任教师1046人，减少77人；在校学生13159人，减少863人；全年招生1293人，减少65",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 139
+      },
+      "primary.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 139
+      },
+      "junior.schools": {
+        "value": 13.0,
+        "raw_value": "13",
+        "raw_unit": "所",
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": "普通初中13所；专任教师676人，减少5人；在校学生843",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 139
+      },
+      "junior.teachers": {
+        "value": 676.0,
+        "raw_value": "676",
+        "raw_unit": "人",
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": "普通初中13所；专任教师676人，减少5人；在校学生8432人，增加172人",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 139
+      },
+      "junior.students": {
+        "value": 8432.0,
+        "raw_value": "8432",
+        "raw_unit": "人",
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": "普通初中13所；专任教师676人，减少5人；在校学生8432人，增加172人；全年招生2788人，减少46",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 139
+      },
+      "junior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 139
+      },
+      "senior.schools": {
+        "value": 1.0,
+        "raw_value": "1",
+        "raw_unit": "所",
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": "普通高中1所；专任教师287人，增加9人；在校学生401",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 139
+      },
+      "senior.teachers": {
+        "value": 287.0,
+        "raw_value": "287",
+        "raw_unit": "人",
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": "普通高中1所；专任教师287人，增加9人；在校学生4019人，减少44人；",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 139
+      },
+      "senior.students": {
+        "value": 4019.0,
+        "raw_value": "4019",
+        "raw_unit": "人",
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": "普通高中1所；专任教师287人，增加9人；在校学生4019人，减少44人；全年招生1400人，与去年持平",
+        "statistic_status": "partly_preliminary",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报原文提取",
+        "version_id": 139
+      },
+      "senior.student_teacher_ratio": {
+        "value": null,
+        "raw_value": null,
+        "raw_unit": null,
+        "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence_url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+        "evidence": null,
+        "statistic_status": "missing",
+        "statistic_status_evidence": "本公报部分数据为初步统计数，部分数据为预计数",
+        "note": "公报未明示该学段的同口径字段",
+        "version_id": 139
+      }
+    }
+  },
+  "sources": {
+    "haikou_bulletin": {
+      "title": "2025年海口市国民经济和社会发展统计公报",
+      "url": "https://szb.hkwb.net/epaper/xml/hkrb/20260409/A05B20260409C.pdf",
+      "version_id": 125,
+      "raw_path": "haikou_bulletin/73204230708474e7f07f6db1e524b4f4d3fface4be9d2a94f92dc680745138f0.pdf",
+      "raw_hash": "73204230708474e7f07f6db1e524b4f4d3fface4be9d2a94f92dc680745138f0",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-04-09",
+      "issues": [
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "qionghai_bulletin": {
+      "title": "2025年琼海市国民经济和社会发展统计公报",
+      "url": "https://qionghai.hainan.gov.cn/zfxxgkzl/bm/tjj/gkml/202604/t20260422_4063195.html",
+      "version_id": 126,
+      "raw_path": "qionghai_bulletin/04a8feb117e50f88285f267a27ef12c70eab031bb8d8283394d184c9fb57e6a3.html",
+      "raw_hash": "04a8feb117e50f88285f267a27ef12c70eab031bb8d8283394d184c9fb57e6a3",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-04-22",
+      "issues": [
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "danzhou_bulletin": {
+      "title": "2025年儋州市国民经济和社会发展统计公报",
+      "url": "https://www.danzhou.gov.cn/danzhou/zfxxgkzl/bm/tjj/gkml/202604/t20260424_4065555.html",
+      "version_id": 127,
+      "raw_path": "danzhou_bulletin/d2de9426d9e4ab80d7f89c0468234ca073243c25ca5b19a289e40d48c9350f4b.html",
+      "raw_hash": "d2de9426d9e4ab80d7f89c0468234ca073243c25ca5b19a289e40d48c9350f4b",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-04-24",
+      "issues": [
+        {
+          "field": "primary.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "sanya_bulletin": {
+      "title": "2025年三亚市国民经济和社会发展统计公报",
+      "url": "https://tjj.sanya.gov.cn/tjjsite/gmjjxx/202603/e5cddcdc259b454887ac3d3713e8db42.shtml",
+      "version_id": 129,
+      "raw_path": "sanya_bulletin/6454bf4cc4c7b2cfba71df4e5d26b5c0e52caa8a6a1de8c57b271b24e9913cbb.html",
+      "raw_hash": "6454bf4cc4c7b2cfba71df4e5d26b5c0e52caa8a6a1de8c57b271b24e9913cbb",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-03-09",
+      "issues": [
+        {
+          "field": "publication_date",
+          "reason": "元数据与正文发布日期不一致，保留两者待核验"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.schools",
+          "reason": "普通中学校数合计，未分初中和普通高中"
+        },
+        {
+          "field": "junior.teachers",
+          "reason": "普通中学教师合计，未分初中和普通高中"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.schools",
+          "reason": "普通中学校数合计，未分初中和普通高中"
+        },
+        {
+          "field": "senior.teachers",
+          "reason": "普通中学教师合计，未分初中和普通高中"
+        },
+        {
+          "field": "senior.students",
+          "reason": "高中阶段学生数包含更广范围，未明示普通高中在校生数"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "tunchang_bulletin": {
+      "title": "2025年屯昌县国民经济和社会发展统计公报",
+      "url": "https://tunchang.hainan.gov.cn/xxgkzl/xgbmxxgk/xtjj/zfxxgkml26/202607/t20260713_4109295.html",
+      "version_id": 128,
+      "raw_path": "tunchang_bulletin/bc2bb24d6fad824fac6e48f09e8c7a1fcfc25701b0513e95b1c0e32f53d5b1b9.html",
+      "raw_hash": "bc2bb24d6fad824fac6e48f09e8c7a1fcfc25701b0513e95b1c0e32f53d5b1b9",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-07-13",
+      "issues": [
+        {
+          "field": "primary.schools",
+          "reason": "公报小学校数含教学点，待取得普通小学校数"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.students",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "wenchang_bulletin": {
+      "title": "2025年文昌市国民经济和社会发展统计公报",
+      "url": "https://wenchang.hainan.gov.cn/wenchang/tjgb/202604/a28ed57434c04f01967efac8fe0e1f69.shtml",
+      "version_id": 130,
+      "raw_path": "wenchang_bulletin/925c0250b766b595e277eae7703e3f6d1727ce77d47999fbb458cf596b52856e.html",
+      "raw_hash": "925c0250b766b595e277eae7703e3f6d1727ce77d47999fbb458cf596b52856e",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-04-20",
+      "issues": [
+        {
+          "field": "primary.schools",
+          "reason": "同一学段和指标出现口径差异或不一致数值，待核实"
+        },
+        {
+          "field": "primary.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "primary.students",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.students",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "ledong_bulletin": {
+      "title": "2025年乐东黎族自治县国民经济和社会发展统计公报",
+      "url": "https://ledong.hainan.gov.cn/ledong/tjgb/202605/8baf46b30f0d4d01b26463dc6b0b61be.shtml",
+      "version_id": 131,
+      "raw_path": "ledong_bulletin/cb046650dff051d0eada1e82e4d9688cbef23e116d3a4118476d8d57cd0d553f.html",
+      "raw_hash": "cb046650dff051d0eada1e82e4d9688cbef23e116d3a4118476d8d57cd0d553f",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-05-07",
+      "issues": [
+        {
+          "field": "primary.schools",
+          "reason": "公报小学校数含教学点，待取得普通小学校数"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "chengmai_bulletin": {
+      "title": "2025年澄迈县国民经济和社会发展统计公报",
+      "url": "https://chengmai.hainan.gov.cn/chengmai/tjgb/202610/08181ad1825b468c8deb4058ecb6a309.shtml",
+      "version_id": 132,
+      "raw_path": "chengmai_bulletin/81f7b33bb12ebc719d6bcce2594f76ad2d082c5c88cc76b740d80244ad9cb6a4.html",
+      "raw_hash": "81f7b33bb12ebc719d6bcce2594f76ad2d082c5c88cc76b740d80244ad9cb6a4",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-10-27",
+      "issues": [
+        {
+          "field": "primary.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "primary.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "changjiang_bulletin": {
+      "title": "2025年昌江黎族自治县国民经济和社会发展统计公报",
+      "url": "https://changjiang.hainan.gov.cn/changjiang/tjgb/202605/e6c8c4d7370f41e8a7c304d1dbb73fe7.shtml",
+      "version_id": 133,
+      "raw_path": "changjiang_bulletin/b5750af71cf9563ec225a7cb85c38f20743863d03688d4502679a96192f02f8e.html",
+      "raw_hash": "b5750af71cf9563ec225a7cb85c38f20743863d03688d4502679a96192f02f8e",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-05-07",
+      "issues": [
+        {
+          "field": "primary.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "primary.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "wanning_bulletin": {
+      "title": "2025年万宁市国民经济和社会发展统计公报",
+      "url": "https://wanning.hainan.gov.cn/zfxxgk/sgbmgk/tjj/gkml/202605/t20260511_4072729.html",
+      "version_id": 134,
+      "raw_path": "wanning_bulletin/a758e8e19c8acf3f4400cf5dcde008eb066b3ee37fec6cfe1ca4ca54b59a4ed3.html",
+      "raw_hash": "a758e8e19c8acf3f4400cf5dcde008eb066b3ee37fec6cfe1ca4ca54b59a4ed3",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-05-11",
+      "issues": [
+        {
+          "field": "primary.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.students",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "dongfang_bulletin": {
+      "title": "2025年东方市国民经济和社会发展统计公报",
+      "url": "https://dongfang.hainan.gov.cn/xxgkzl/stjj/xxgkml/202605/t20260529_4083885.html",
+      "version_id": 135,
+      "raw_path": "dongfang_bulletin/925d6e133599b6dd97242c0193c3a08f0c134991b37f8260556264bbcb011968.html",
+      "raw_hash": "925d6e133599b6dd97242c0193c3a08f0c134991b37f8260556264bbcb011968",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-05-29",
+      "issues": [
+        {
+          "field": "primary.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.students",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "lingao_bulletin": {
+      "title": "2025年临高县经济和社会发展统计公报",
+      "url": "https://lingao.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260529_4083957.html",
+      "version_id": 136,
+      "raw_path": "lingao_bulletin/664234c565441fcc83951187747713e5b34953d4c5e7555b4b08fb0e8ef5154c.html",
+      "raw_hash": "664234c565441fcc83951187747713e5b34953d4c5e7555b4b08fb0e8ef5154c",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-05-29",
+      "issues": [
+        {
+          "field": "primary.teachers",
+          "reason": "公报明示58人，数量异常，待发布方核实"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "dingan_bulletin": {
+      "title": "2025年定安县国民经济和社会发展统计公报",
+      "url": "https://dingan.hainan.gov.cn/dingan/zfxxgkzl/bm/tjj/gkml/202605/t20260529_4084042.html",
+      "version_id": 137,
+      "raw_path": "dingan_bulletin/9f91fa451a31789387e69a20f83643e42fa112088444d16d0a9a3be63532973a.html",
+      "raw_hash": "9f91fa451a31789387e69a20f83643e42fa112088444d16d0a9a3be63532973a",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-05-29",
+      "issues": [
+        {
+          "field": "primary.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "baoting_bulletin": {
+      "title": "2025年保亭国民经济与社会发展统计公报",
+      "url": "https://baoting.hainan.gov.cn/zfxxgk/xgbmgk/tjj/gkml/202606/t20260625_4099234.html",
+      "version_id": 138,
+      "raw_path": "baoting_bulletin/bc43b4b22edda28fe91296db8af1f266ebe100dabf39d17649fd8a4f9a866d1b.html",
+      "raw_hash": "bc43b4b22edda28fe91296db8af1f266ebe100dabf39d17649fd8a4f9a866d1b",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-06-25",
+      "issues": [
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.students",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.schools",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.teachers",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.students",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "qiongzhong_bulletin": {
+      "title": "2025年琼中县国民经济和社会发展统计公报",
+      "url": "https://qiongzhong.hainan.gov.cn/xxgkzl/tongjiju/xxgkml/202605/t20260527_4082750.html",
+      "version_id": 139,
+      "raw_path": "qiongzhong_bulletin/34210e407615532787bce0e3488254902de8a504492ad05083d7703fd0f69bdb.html",
+      "raw_hash": "34210e407615532787bce0e3488254902de8a504492ad05083d7703fd0f69bdb",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-05-27",
+      "issues": [
+        {
+          "field": "primary.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "junior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        },
+        {
+          "field": "senior.student_teacher_ratio",
+          "reason": "公报未明示该学段的同口径字段"
+        }
+      ]
+    },
+    "moe_ai_2026": {
+      "title": "教育部等五部门关于印发《“人工智能+教育”行动计划》的通知",
+      "url": "https://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html",
+      "version_id": 124,
+      "raw_path": "moe_ai_2026/96281e272948029ed5699d5547c2a463b2c1f0a05b521be1250502a09a2a43a7.html",
+      "raw_hash": "96281e272948029ed5699d5547c2a463b2c1f0a05b521be1250502a09a2a43a7",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-04-10",
+      "issues": [
+        {
+          "field": "document_date",
+          "reason": "文档目录日期2026-04-08，正文落款2026-04-02，分别保留"
+        }
+      ]
+    },
+    "smartedu_teacher_center": {
+      "title": "人工智能赋能教师发展现场会举行",
+      "url": "https://www.moe.gov.cn/jyb_zzjg/huodong/202610/t20261011_1453584.html",
+      "version_id": 93,
+      "raw_path": "smartedu_teacher_center/641593980b8a568aa6c460aed72fb09bfa2ebc29fca2b5476975446f3b852b1b.html",
+      "raw_hash": "641593980b8a568aa6c460aed72fb09bfa2ebc29fca2b5476975446f3b852b1b",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-10-10",
+      "issues": [
+        {
+          "field": "course_catalog",
+          "reason": "本条依据教育部上线公告，专区目录及课程字段待核实"
+        }
+      ]
+    },
+    "hainnu_ai_training": {
+      "title": "海南师范大学关于举办中小学管理者智能教育领导力及中小学教师AI赋能教学专题研修班的通知",
+      "url": "https://jxjyxy.hainnu.edu.cn/2026/0615/c1695a166134/page.htm",
+      "version_id": 109,
+      "raw_path": "hainnu_ai_training/6d1d134a712e926cdaa2670617028f3119501afc7fe3cf95191e722b0ee6e21b.html",
+      "raw_hash": "6d1d134a712e926cdaa2670617028f3119501afc7fe3cf95191e722b0ee6e21b",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-06-15",
+      "issues": []
+    },
+    "cse_ai_seminar": {
+      "title": "中国教育学会 - 关于举办中国教育学会中小学信息技术教育专业委员会2026年年会暨第18届中小学信息技术教育研讨会的通知",
+      "url": "https://www.cse.edu.cn/index/detail.html?category=118&id=5176",
+      "version_id": 140,
+      "raw_path": "cse_ai_seminar/0d3db9e3bcae5370a72244f1d3bbbae9905cb7a964d9b8888b954bc8e70ff66c.html",
+      "raw_hash": "0d3db9e3bcae5370a72244f1d3bbbae9905cb7a964d9b8888b954bc8e70ff66c",
+      "acquisition_mode": "live_http",
+      "publication_date": "2026-10-19",
+      "issues": []
+    }
+  },
+  "pending_counties": {
+    "五指山市": {
+      "url": "https://wzs.hainan.gov.cn/wzsstjj/zwgk/right.shtml?ddtab=true",
+      "reason": "市统计局公开栏目未定位到原件。wuzhishan.hainan.gov.cn访问TLS失败，wzs官方入口可访问。"
+    },
+    "白沙县": {
+      "url": "https://baisha.hainan.gov.cn/baisha/sj/tjsj/",
+      "reason": "统计数据栏目未找到目标公报原件。另见年鉴索引检索结果，官方页面返回站内不存在提示。"
+    },
+    "陵水县": {
+      "url": "https://lingshui.hainan.gov.cn/sjfb/",
+      "reason": "公开数据与年鉴栏目可访问，本轮未定位到2025年相关教育统计原件。"
+    }
+  },
+  "official_source_checks": [
+    {
+      "url": "https://stats.hainan.gov.cn/tjj/tjsu/ndsj/",
+      "result": "栏目实测HTTP 200，默认指向2025年年鉴目录。当前目录未定位到2026册。"
+    },
+    {
+      "url": "https://www.moe.gov.cn/jyb_sjzl/moe_560/2025/gedi/",
+      "result": "本次采集HTTP 404。公开检索定位到全国2025公报和2024分地区统计。"
+    },
+    {
+      "url": "https://teta.ncet.edu.cn/neweduc/portal/dj/listBulletin.do",
+      "result": "首屏8条相关公告均已登记。"
+    },
+    {
+      "url": "https://jiaoshi.smartedu.cn/",
+      "result": "robots请求403，依据教育部上线公告登记入口。"
+    }
+  ]
+}

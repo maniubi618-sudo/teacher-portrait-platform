@@ -1,0 +1,133 @@
+{
+  "checked_at": "2026-11-06T08:43:19.999272+08:00",
+  "demo": true,
+  "checks": [
+    {
+      "check": "运行中数据库健康",
+      "passed": true
+    },
+    {
+      "check": "管理员登录",
+      "passed": true
+    },
+    {
+      "check": "/dashboard HTTP与结构",
+      "passed": true
+    },
+    {
+      "check": "/clusters HTTP与结构",
+      "passed": true
+    },
+    {
+      "check": "/regions HTTP与结构",
+      "passed": true
+    },
+    {
+      "check": "/scenarios HTTP与结构",
+      "passed": true
+    },
+    {
+      "check": "/analysis/correlation HTTP与结构",
+      "passed": true
+    },
+    {
+      "check": "/analysis/regression HTTP与结构",
+      "passed": true
+    },
+    {
+      "check": "/development-index HTTP与结构",
+      "passed": true
+    },
+    {
+      "check": "/quality HTTP与结构",
+      "passed": true
+    },
+    {
+      "check": "500人动态统计",
+      "passed": true
+    },
+    {
+      "check": "K-Means实际结果",
+      "passed": true
+    },
+    {
+      "check": "OLS可计算",
+      "passed": true
+    },
+    {
+      "check": "熵权和为1",
+      "passed": true
+    },
+    {
+      "check": "空筛选不回退全库",
+      "passed": true
+    },
+    {
+      "check": "实际HTTP导出可读取",
+      "passed": true
+    },
+    {
+      "check": "school_admin登录",
+      "passed": true
+    },
+    {
+      "check": "school_admin驾驶舱",
+      "passed": true
+    },
+    {
+      "check": "school_admin跨校/他人明细拒绝",
+      "passed": true
+    },
+    {
+      "check": "researcher登录",
+      "passed": true
+    },
+    {
+      "check": "researcher驾驶舱",
+      "passed": true
+    },
+    {
+      "check": "teacher登录",
+      "passed": true
+    },
+    {
+      "check": "teacher驾驶舱",
+      "passed": true
+    },
+    {
+      "check": "teacher跨校/他人明细拒绝",
+      "passed": true
+    },
+    {
+      "check": "authority登录",
+      "passed": true
+    },
+    {
+      "check": "authority驾驶舱",
+      "passed": true
+    },
+    {
+      "check": "主管部门个人导出拒绝",
+      "passed": true
+    }
+  ],
+  "visible_teacher_counts": {
+    "school_admin": 21,
+    "researcher": 168,
+    "teacher": 1,
+    "authority": 168
+  },
+  "metrics": {
+    "complete_count": 379,
+    "clusters": 2,
+    "silhouette": 0.52648,
+    "regression_n": 500,
+    "regression_r_squared": 0.5091926709669541,
+    "entropy_weights": [
+      0.1590213276682345,
+      0.2263001964230719,
+      0.32354786017424136,
+      0.2911306157344522
+    ]
+  }
+}

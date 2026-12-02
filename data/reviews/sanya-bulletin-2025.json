@@ -1,0 +1,20 @@
+{
+  "education_sha256": "cb9454f64a24b5b1fb6634f458566b2b5f237b25eff1b89d78127d15874131f5",
+  "notes_sha256": "27f8b52de6c1c77d97cf77ca5e2ecddf92cd2f404551c6212074ec8f2d039349",
+  "education_page": 12,
+  "notes_page": 14,
+  "status_evidence": "公报中各项统计数据为初步统计数",
+  "fields": [
+    {"stage": "primary", "metric": "schools", "raw_value": "105", "evidence": "小学105所"},
+    {"stage": "primary", "metric": "teachers", "raw_value": "5638", "evidence": "专任教师分项，小学教师5638人"},
+    {"stage": "primary", "metric": "students", "raw_value": "84443", "evidence": "在校学生分项，小学学生84443人"},
+    {"stage": "junior", "metric": "students", "raw_value": "41642", "evidence": "在校学生分项，初中学生41642人"}
+  ],
+  "rejected": {
+    "junior.schools": "普通中学校数合计，未分初中和普通高中",
+    "junior.teachers": "普通中学教师合计，未分初中和普通高中",
+    "senior.schools": "普通中学校数合计，未分初中和普通高中",
+    "senior.teachers": "普通中学教师合计，未分初中和普通高中",
+    "senior.students": "高中阶段学生数包含更广范围，未明示普通高中在校生数"
+  }
+}
